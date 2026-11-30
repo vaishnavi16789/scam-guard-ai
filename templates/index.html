@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCAM GUARD AI | Detect Before You Trust</title>
+  <link rel="stylesheet" href="/static/css/style.css?v=2.5">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2300f0ff'><path d='M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 2.18l7 3.12v4.7c0 4.54-3.14 8.79-7 9.88-3.86-1.09-7-5.34-7-9.88v-4.7l7-3.12z'/></svg>">
+</head>
+<body>
+  <div class="app-container">
+    
+    <!-- LEFT SIDEBAR NAVIGATION -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-icon">
+          <!-- Cyber Shield SVG -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+        </div>
+        <div class="brand-title">
+          <h1>SCAM GUARD AI</h1>
+          <span class="brand-sub">Cyber Defense Assistant</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-item active" data-section="dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
+          <span>Dashboard & Omni-Scan</span>
+        </button>
+
+        <button class="nav-item" data-section="url-checker">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span>Website Link Checker</span>
+        </button>
+
+        <button class="nav-item" data-section="live-inspector">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Safe Live Inspector</span>
+        </button>
+
+        <button class="nav-item" data-section="sms-detector">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            <line x1="9" y1="10" x2="15" y2="10"></line>
+            <line x1="12" y1="7" x2="12" y2="13"></line>
+          </svg>
+          <span>SMS Scam Detector</span>
+        </button>
+
+        <button class="nav-item" data-section="phone-checker">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Phone Number Inspector</span>
+        </button>
+
+        <button class="nav-item" data-section="voice-analyzer">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+            <line x1="12" y1="19" x2="12" y2="23"></line>
+            <line x1="8" y1="23" x2="16" y2="23"></line>
+          </svg>
+          <span>AI Voice Scam Analyzer</span>
+        </button>
+
+        <button class="nav-item" data-section="upi-safety">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+            <line x1="1" y1="10" x2="23" y2="10"></line>
+            <path d="M16 16h2"></path>
+          </svg>
+          <span>UPI Payment Safety</span>
+        </button>
+
+        <button class="nav-item" data-section="community-reports">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span>Community Reports</span>
+        </button>
+
+        <button class="nav-item" data-section="awareness-centre">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span>Awareness Centre</span>
+        </button>
+
+        <button class="nav-item" data-section="settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+          <span>Settings & Privacy</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="system-status">
+          <span>Engine Status</span>
+          <div class="status-indicator">
+            <span class="status-dot"></span>
+            <span>ACTIVE</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+      
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+          <div class="page-breadcrumb">
+            Module: <strong id="currentBreadcrumb">Dashboard & Omni-Scan</strong>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <a href="tel:1930" class="emergency-pill" title="National Cyber Crime Reporting Helpline">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>Dial 1930 Cyber Helpline</span>
+          </a>
+          <span class="badge-status-pro" style="background: rgba(0, 240, 255, 0.1); border: 1px solid var(--cyan-accent); color: var(--cyan-accent); padding: 0.35rem 0.75rem; border-radius: var(--radius-sm); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;">Cyber Defense Pro</span>
+        </div>
+      </header>
+
+      <!-- CONTENT BODY -->
+      <main class="content-body">
+
+        <!-- ========================================================
+             1. DASHBOARD & UNIVERSAL OMNI-SCANNER SECTION
+             ======================================================== -->
+        <section id="section-dashboard" class="page-section active">
+          
+          <div class="alert-banner info-banner">
+            <div class="alert-banner-text">
+              <strong>Demonstration Baseline Active:</strong> Metrics combine initialized baseline simulation benchmarks with your live on-screen scanning events.
+              <span class="sample-data-label">Sample Data Label</span>
+            </div>
+            <a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline-cyan btn-sm">Official Portal</a>
+          </div>
+
+          <div class="section-header">
+            <div class="section-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="12 6 12 12 14 14"></polygon>
+              </svg>
+              <span>Instant Cyber Defense Terminal</span>
+            </div>
+            <h2>SCAM GUARD AI</h2>
+            <p style="font-size: 1.15rem; color: var(--cyan-accent); font-weight: 500; margin-top: 0.25rem;">
+              "Detect Before You Trust."
+            </p>
+            <p>
+              Paste any suspicious link, website, SMS, or phone number below. SCAM GUARD AI will immediately analyze the input, determine if it is a scam or safe to use, and give you complete structural information.
+            </p>
+          </div>
+
+          <!-- UNIVERSAL OMNI-SCANNER COMPONENT (FRONT AND CENTER) -->
+          <div class="omni-scanner-box">
+            <div class="omni-header-row">
+              <div class="omni-title">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--cyan-accent);">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                <h3>Universal Threat Scanner</h3>
+              </div>
+
+              <!-- Type selection tabs -->
+              <div class="omni-type-pills">
+                <button type="button" class="type-pill-btn active" data-type="auto" onclick="setOmniType('auto', this)">⚡ Auto-Detect</button>
+                <button type="button" class="type-pill-btn" data-type="url" onclick="setOmniType('url', this)">🔗 Website Link</button>
+                <button type="button" class="type-pill-btn" data-type="sms" onclick="setOmniType('sms', this)">💬 SMS Text</button>
+                <button type="button" class="type-pill-btn" data-type="phone" onclick="setOmniType('phone', this)">📞 Phone Number</button>
+              </div>
+            </div>
+
+            <!-- Input area -->
+            <div class="omni-input-wrapper">
+              <textarea id="omniInput" class="omni-textarea" placeholder="Paste any website link (e.g. sbi-kyc-update.xyz), SMS message, or phone number here... Press Enter or click 'Scan & Analyze Now'" onkeydown="handleOmniKeyDown(event)"></textarea>
+            </div>
+
+            <!-- Action buttons and quick preset chips -->
+            <div class="omni-actions-row">
+              <div class="omni-presets">
+                <span style="font-size: 0.75rem; color: var(--text-dim); font-weight: 700; text-transform: uppercase;">Quick Test:</span>
+                <button class="omni-preset-chip" onclick="loadOmniSample('sbi_typosquat')">🚨 Fake Bank Link (.xyz)</button>
+                <button class="omni-preset-chip" onclick="loadOmniSample('electricity_sms')">🚨 Electricity Cutoff SMS</button>
+                <button class="omni-preset-chip" onclick="loadOmniSample('suspicious_mobile')">🚨 Personal SIM (Claiming Police)</button>
+                <button class="omni-preset-chip" onclick="loadOmniSample('official_bank')">✅ Official SBI (onlinesbi.sbi)</button>
+                <button class="omni-preset-chip" onclick="loadOmniSample('official_header')">✅ Registered SMS Header (AD-SBIIN)</button>
+              </div>
+
+              <div style="display: flex; gap: 0.75rem; align-items: center;">
+                <button class="btn btn-secondary btn-sm" onclick="clearOmniInput()">Clear</button>
+                <button class="btn btn-primary" id="btnOmniScan" onclick="runUniversalScan()">
+                  <div class="spinner" id="omniSpinner"></div>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                  <span>Scan & Analyze Now</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- UNIVERSAL DYNAMIC RESULTS DISPLAY AREA -->
+            <div class="results-box" id="omniResultsBox">
+              <div class="result-card">
+                <div class="result-header">
+                  <div>
+                    <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.35rem;">
+                      <span class="badge-risk" id="omniRiskBadge">SCAM DETECTED</span>
+                      <span id="omniDetectedTypeBadge" style="background: rgba(255,255,255,0.08); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem; color: var(--cyan-accent); font-weight: 600;">Website Link</span>
+                    </div>
+                    <h4 id="omniSafetyVerdict" style="color: #fff; font-size: 1.15rem; margin: 0.25rem 0;">DANGEROUS PHISHING LINK</h4>
+                    <div style="display: flex; gap: 0.5rem; align-items: center; margin-top: 0.65rem; flex-wrap: wrap;">
+                      <button type="button" class="btn btn-outline-cyan btn-sm" onclick="printThreatReport()" title="Print formal threat certificate">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                        <span>Print Threat Certificate</span>
+                      </button>
+                      <button type="button" class="btn btn-secondary btn-sm" onclick="copyThreatSummary()" title="Copy summary text">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        <span>Copy Summary</span>
+                      </button>
+                      <button type="button" class="btn btn-primary btn-sm" id="btnOmniEscalateLive" onclick="escalateToLiveInspection()" style="display: none;" title="Open URL in isolated sandbox browser worker">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span>Inspect in Sandbox</span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="score-meter-wrap">
+                    <div>
+                      <div class="score-number" id="omniRiskScore">90</div>
+                      <div style="font-size: 0.72rem; color: var(--text-dim); text-align: right;">THREAT SCORE / 100</div>
+                    </div>
+                    <div class="score-bar-bg">
+                      <div class="score-bar-fill" id="omniScoreBar"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Executive Summary Narrative -->
+                <div class="summary-narrative-box" id="omniNarrativeBox">
+                  <!-- Rendered dynamically -->
+                </div>
+
+                <!-- Complete Summary & Entity Intelligence (What It Is About, Why It Is Used, What It Is For) -->
+                <div class="entity-intelligence-card" id="omniEntityCard">
+                  <div class="entity-card-header">
+                    <div class="entity-card-title">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                      </svg>
+                      <span>Complete Summary & Entity Intelligence</span>
+                    </div>
+                    <span class="entity-category-pill" id="omniEntityCategory">Analysis Active</span>
+                  </div>
+                  <div class="entity-info-grid">
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">📌</span>
+                        <strong>What It Is About</strong>
+                      </div>
+                      <div class="info-item-content" id="omniWhatItIsAbout">Loading entity profile...</div>
+                    </div>
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">🎯</span>
+                        <strong>Why It Is Used</strong>
+                      </div>
+                      <div class="info-item-content" id="omniWhyItIsUsed">Loading purpose and intent...</div>
+                    </div>
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">⚙️</span>
+                        <strong>What It Is For</strong>
+                      </div>
+                      <div class="info-item-content" id="omniWhatItIsFor">Loading functional target...</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Complete Website Intelligence Profile (Visible when input is a URL) -->
+                <div id="omniWebsiteProfileSection" style="display: none;">
+                  <div class="result-section-title">Complete Website & Domain Intelligence Profile</div>
+                  <div class="website-profile-grid" id="omniWebsiteProfileGrid">
+                    <!-- Populated dynamically -->
+                  </div>
+                </div>
+
+                <!-- Structural Forensics / Matched Triggers -->
+                <div class="result-section">
+                  <div class="result-section-title" id="omniFindingsTitle">Structural Forensics & Indicators</div>
+                  <div id="omniFindingsList" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <!-- Rendered dynamically -->
+                  </div>
+                </div>
+
+                <!-- Actionable Safety Recommendations -->
+                <div class="result-section">
+                  <div class="result-section-title">Recommended Safety Actions</div>
+                  <ul class="actions-list" id="omniActionsList">
+                    <!-- Rendered dynamically -->
+                  </ul>
+                </div>
+
+                <!-- Security Transparency Disclaimer -->
+                <div class="disclaimer-text">
+                  <strong>Assessment Transparency:</strong> SCAM GUARD AI performs live sandbox structural and linguistic inspection without executing untrusted external code. Results represent algorithmic threat evaluations; no automated tool provides 100% immunity.
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- METRICS GRID -->
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">Total Analyzed</span>
+                <div class="metric-icon-wrap">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="8" x2="12" y2="12"></line>
+                    <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="metric-value" id="stat-total-scans">1,540</div>
+              <div class="metric-desc">Aggregate inspection events</div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">Suspicious SMS Identified</span>
+                <div class="metric-icon-wrap" style="color: var(--danger-red);">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                  </svg>
+                </div>
+              </div>
+              <div class="metric-value" id="stat-sms-scans">810</div>
+              <div class="metric-desc">Smishing & fake notices caught</div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">Suspicious Links Checked</span>
+                <div class="metric-icon-wrap" style="color: var(--warning-amber);">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                  </svg>
+                </div>
+              </div>
+              <div class="metric-value" id="stat-url-scans">520</div>
+              <div class="metric-desc">Typosquatted & IP hosts detected</div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-top">
+                <span class="metric-label">Community Reports</span>
+                <div class="metric-icon-wrap" style="color: var(--blue-electric);">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                  </svg>
+                </div>
+              </div>
+              <div class="metric-value" id="stat-community-reports">5</div>
+              <div class="metric-desc">Citizen submitted advisories</div>
+            </div>
+          </div>
+
+          <!-- QUICK ACCESS CARDS -->
+          <h3 style="font-size: 1.15rem; margin-bottom: 1rem; color: #fff;">Cyber Defense Arsenal</h3>
+          <div class="quick-access-grid">
+            <div class="quick-card" onclick="switchSection('url-checker')">
+              <div>
+                <div class="quick-card-header">
+                  <div class="quick-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <line x1="2" y1="12" x2="22" y2="12"></line>
+                      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                  </div>
+                  <h4>Website Link Checker</h4>
+                </div>
+                <p>Verify links without visiting them. Evaluates typosquatted bank domains, deceptive subdomains, raw IP addresses, and suspicious TLDs.</p>
+              </div>
+              <div class="quick-card-action">
+                <span>Check URL</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </div>
+            </div>
+
+            <div class="quick-card" onclick="switchSection('live-inspector')">
+              <div>
+                <div class="quick-card-header">
+                  <div class="quick-icon" style="color: var(--cyan-accent);">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                      <line x1="8" y1="21" x2="16" y2="21"></line>
+                      <line x1="12" y1="17" x2="12" y2="21"></line>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <h4>Safe Live Inspector</h4>
+                </div>
+                <p>Inspect suspect websites in an isolated, disposable browser sandbox. Renders visual DOM, intercepts SSRF, and captures live screenshot evidence.</p>
+              </div>
+              <div class="quick-card-action">
+                <span>Launch Live Sandbox</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </div>
+            </div>
+
+            <div class="quick-card" onclick="switchSection('sms-detector')">
+              <div>
+                <div class="quick-card-header">
+                  <div class="quick-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                  </div>
+                  <h4>SMS Scam Detector</h4>
+                </div>
+                <p>Inspect suspicious text messages for urgent electricity cutoff threats, OTP requests, fake lottery rewards, and job scams.</p>
+              </div>
+              <div class="quick-card-action">
+                <span>Launch Scanner</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </div>
+            </div>
+
+            <div class="quick-card" onclick="switchSection('phone-checker')">
+              <div>
+                <div class="quick-card-header">
+                  <div class="quick-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </div>
+                  <h4>Phone Number Inspector</h4>
+                </div>
+                <p>Inspect caller numbers, 10-digit mobile SIMs impersonating electricity boards or police, and TRAI banking SMS headers.</p>
+              </div>
+              <div class="quick-card-action">
+                <span>Inspect Number</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </div>
+            </div>
+
+            <div class="quick-card" onclick="switchSection('upi-safety')">
+              <div>
+                <div class="quick-card-header">
+                  <div class="quick-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                      <line x1="1" y1="10" x2="23" y2="10"></line>
+                    </svg>
+                  </div>
+                  <h4>UPI Payment Safety</h4>
+                </div>
+                <p>Interactive pre-transaction safety checklist to ensure you never enter your PIN to receive money or fall for fake QR codes.</p>
+              </div>
+              <div class="quick-card-action">
+                <span>Evaluate Payment</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========================================================
+             2. WEBSITE LINK CHECKER SECTION
+             ======================================================== -->
+        <section id="section-url-checker" class="page-section">
+          <div class="section-header">
+            <div class="section-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+              </svg>
+              <span>Domain & URL Structural Forensics</span>
+            </div>
+            <h2>Website Link Checker</h2>
+            <p>Paste a suspicious web link to inspect its structural safety without visiting or executing untrusted code in your browser.</p>
+          </div>
+
+          <div class="alert-banner">
+            <div class="alert-banner-text">
+              <strong>Crucial Cybersecurity Reality:</strong> A padlock icon or <code>https://</code> does <em>not</em> prove a website is legitimate. Over 80% of modern phishing domains use free SSL certificates to appear authentic.
+            </div>
+          </div>
+
+          <div class="cyber-card">
+            <!-- URL Presets -->
+            <div class="presets-container">
+              <span class="preset-chip-label">Test Links:</span>
+              <button class="preset-chip" onclick="loadUrlSample('sbi_typosquat')">🚨 Fake SBI Netbanking (.xyz)</button>
+              <button class="preset-chip" onclick="loadUrlSample('ip_address')">🚨 Raw IP Host (192.168.1.50)</button>
+              <button class="preset-chip" onclick="loadUrlSample('free_recharge')">🚨 Reward Scam (.top)</button>
+              <button class="preset-chip" onclick="loadUrlSample('subdomain_trap')">🚨 Subdomain Brand Mimic</button>
+              <button class="preset-chip" onclick="loadUrlSample('official_sbi')">✅ Official SBI (onlinesbi.sbi)</button>
+              <button class="preset-chip" onclick="loadUrlSample('official_gov')">✅ Official Gov (cybercrime.gov.in)</button>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="urlInput">Website URL or Domain Name:</label>
+              <input type="text" id="urlInput" class="form-control" placeholder="e.g. sbi-kyc-verify-account.xyz/login or http://192.168.1.50/portal">
+            </div>
+
+            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+              <button class="btn btn-primary" id="btnAnalyzeUrl" onclick="analyzeURL()">
+                <div class="spinner" id="urlSpinner"></div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                <span>Inspect URL Structure</span>
+              </button>
+              <button class="btn btn-secondary btn-sm" onclick="clearUrlInput()">Clear URL</button>
+            </div>
+
+            <!-- URL Results Box -->
+            <div class="results-box" id="urlResults">
+              <div class="result-card">
+                <div class="result-header">
+                  <div>
+                    <span class="badge-risk" id="urlRiskBadge">HIGH RISK</span>
+                    <p id="urlSummaryStatement" style="color: #fff; font-size: 0.95rem; margin-top: 0.5rem;"></p>
+                    <div style="font-size: 0.8rem; color: var(--text-dim); margin-top: 0.25rem;">
+                      Inspected Host: <strong id="urlParsedHost" style="color: var(--cyan-accent); font-family: var(--font-mono);"></strong>
+                    </div>
+                    <div style="display: flex; gap: 0.5rem; align-items: center; margin-top: 0.65rem;">
+                      <button type="button" class="btn btn-outline-cyan btn-sm" onclick="escalateUrlToLiveInspection()" title="Open URL in isolated sandbox browser worker">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span>Run Safe Live Inspection</span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="score-meter-wrap">
+                    <div>
+                      <div class="score-number" id="urlRiskScore">0</div>
+                      <div style="font-size: 0.72rem; color: var(--text-dim); text-align: right;">RISK SCORE / 100</div>
+                    </div>
+                    <div class="score-bar-bg">
+                      <div class="score-bar-fill" id="urlScoreBar"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Complete Summary & Domain Intelligence -->
+                <div class="entity-intelligence-card" id="urlEntityCard" style="margin-top: 1rem;">
+                  <div class="entity-card-header">
+                    <div class="entity-card-title">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                      </svg>
+                      <span>Complete Summary & Domain Intelligence</span>
+                    </div>
+                    <span class="entity-category-pill" id="urlEntityCategory">Domain Analysis</span>
+                  </div>
+                  <div class="entity-info-grid">
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">📌</span>
+                        <strong>What It Is About</strong>
+                      </div>
+                      <div class="info-item-content" id="urlWhatItIsAbout">Loading domain profile...</div>
+                    </div>
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">🎯</span>
+                        <strong>Why It Is Used</strong>
+                      </div>
+                      <div class="info-item-content" id="urlWhyItIsUsed">Loading purpose and intent...</div>
+                    </div>
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">⚙️</span>
+                        <strong>What It Is For</strong>
+                      </div>
+                      <div class="info-item-content" id="urlWhatItIsFor">Loading functional target...</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Complete website profile -->
+                <div class="result-section">
+                  <div class="result-section-title">Complete Website Profile & Forensics</div>
+                  <div class="website-profile-grid" id="urlProfileGrid"></div>
+                </div>
+
+                <!-- Structural Findings Table -->
+                <div class="result-section">
+                  <div class="result-section-title">Structural Forensics & Indicators</div>
+                  <div id="urlFindingsContainer" style="display: flex; flex-direction: column; gap: 0.6rem;"></div>
+                </div>
+
+                <!-- Recommended Actions -->
+                <div class="result-section">
+                  <div class="result-section-title">Safety Recommendations</div>
+                  <ul class="actions-list" id="urlActionsList"></ul>
+                </div>
+
+                <div class="disclaimer-text">
+                  <strong>Verification Transparency:</strong> Analyzed using structural heuristic inspection. The URL was NOT visited by our server, safeguarding your IP and session. Safe structural indicators do not constitute an absolute guarantee against newly registered attack domains.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ========================================================
+             SAFE LIVE WEBSITE INSPECTOR SECTION (SANDBOXED BROWSER)
+             ======================================================== -->
+        <section id="section-live-inspector" class="page-section">
+          <div class="section-header">
+            <div class="section-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Disposable Sandboxed Browser Worker</span>
+            </div>
+            <h2>Safe Live Website Inspector</h2>
+            <p>
+              Inspect suspect websites inside an isolated, disposable browser sandbox with strict SSRF prevention, threat intelligence reputation, and passive visual/DOM forensics.
+            </p>
+          </div>
+
+          <!-- Sandbox Security Guarantees Banner -->
+          <div class="sandbox-security-banner">
+            <div class="security-banner-header">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--cyan-accent);">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+              <strong>Active Sandbox Security Guarantees</strong>
+            </div>
+            <div class="security-guarantees-grid">
+              <div class="guarantee-item">
+                <span class="guarantee-icon">🛡️</span>
+                <div>
+                  <strong>SSRF Prevention Active</strong>
+                  <p>All hostnames and redirect targets are resolved and verified against private subnets (127.0.0.1, 10.x, 192.168.x, 169.254.169.254 metadata). Internal targets are blocked immediately.</p>
+                </div>
+              </div>
+              <div class="guarantee-item">
+                <span class="guarantee-icon">📦</span>
+                <div>
+                  <strong>Disposable Isolated Container</strong>
+                  <p>Each inspection executes in an ephemeral, single-use user data directory with all local storage, extensions, and ambient credentials disabled. Purged immediately on exit.</p>
+                </div>
+              </div>
+              <div class="guarantee-item">
+                <span class="guarantee-icon">👁️</span>
+                <div>
+                  <strong>Passive Non-Interactive Analysis</strong>
+                  <p>The worker strictly extracts rendered DOM and takes visual screenshots. It never submits forms, types passwords, triggers payments, or downloads binary files.</p>
+                </div>
+              </div>
+              <div class="guarantee-item">
+                <span class="guarantee-icon">🔄</span>
+                <div>
+                  <strong>Redirect Re-Validation</strong>
+                  <p>Every HTTP redirect hop is audited before following. Any attempt to redirect to an unverified or internal destination aborts the session.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cyber-card">
+            <!-- Demonstration presets -->
+            <div class="presets-container">
+              <span class="preset-chip-label">Controlled Tests:</span>
+              <button type="button" class="preset-chip" onclick="runLiveDemo('phishing_sbi')">🚨 Phishing Simulation (Fake SBI KYC)</button>
+              <button type="button" class="preset-chip" onclick="runLiveDemo('official_portal')">✅ Official Portal (Verified SBI)</button>
+              <button type="button" class="preset-chip" onclick="runLiveDemo('ssrf_attack')">🛡️ SSRF Attack Probe (127.0.0.1)</button>
+              <button type="button" class="preset-chip" onclick="runLiveDemo('unreachable_domain')">⚠️ Unreachable / Expired Domain</button>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="liveUrlInput">Enter Live Website URL to Inspect:</label>
+              <div style="display: flex; gap: 0.75rem;">
+                <input type="url" id="liveUrlInput" class="form-control" placeholder="https://example.com or paste suspect link..." onkeydown="handleLiveUrlKeyDown(event)" style="font-family: var(--font-mono);">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="clearLiveUrlInput()">Clear</button>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+              <button class="btn btn-primary" id="btnLiveInspect" onclick="runLiveInspection()">
+                <div class="spinner" id="liveInspectSpinner"></div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Inspect in Sandbox Worker</span>
+              </button>
+
+              <span style="font-size: 0.8rem; color: var(--text-dim);">
+                Only HTTP/HTTPS permitted • Headless Sandbox Chrome/Edge
+              </span>
+            </div>
+
+            <!-- LIVE INSPECTION RESULTS BOX -->
+            <div class="results-box" id="liveInspectResults" style="display: none; margin-top: 1.5rem;">
+              <div class="result-card">
+                
+                <!-- Verdict Header -->
+                <div class="result-header">
+                  <div>
+                    <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.35rem;">
+                      <span class="badge-risk" id="liveRiskBadge">HIGH RISK</span>
+                      <span id="liveVerifiedStatusPill" style="background: rgba(255,255,255,0.08); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem; color: var(--cyan-accent); font-weight: 600;">Sandbox Render Complete</span>
+                    </div>
+                    <h4 id="livePageTitle" style="color: #fff; font-size: 1.15rem; margin: 0.25rem 0;">Page Title Loading...</h4>
+                    <div style="font-size: 0.82rem; color: var(--text-dim); margin-top: 0.25rem;">
+                      Inspected Destination: <strong id="liveInspectedHost" style="color: var(--cyan-accent); font-family: var(--font-mono);"></strong>
+                    </div>
+                  </div>
+                  <div class="score-meter-wrap">
+                    <div>
+                      <div class="score-number" id="liveRiskScore">85</div>
+                      <div style="font-size: 0.72rem; color: var(--text-dim); text-align: right;">THREAT SCORE / 100</div>
+                    </div>
+                    <div class="score-bar-bg">
+                      <div class="score-bar-fill" id="liveScoreBar"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Executive Summary Statement -->
+                <div class="summary-narrative-box" id="liveSummaryNarrative"></div>
+
+                <!-- Live Sandboxed Screenshot Card -->
+                <div class="screenshot-container-card" id="liveScreenshotCard">
+                  <div class="screenshot-card-header">
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                      <span class="browser-dot" style="background: #ef4444;"></span>
+                      <span class="browser-dot" style="background: #f59e0b;"></span>
+                      <span class="browser-dot" style="background: #10b981;"></span>
+                      <span style="font-size: 0.76rem; color: var(--text-dim); margin-left: 0.5rem; font-family: var(--font-mono);" id="liveBrowserAddressBar">https://...</span>
+                    </div>
+                    <div style="display: flex; gap: 0.5rem; align-items: center;">
+                      <span class="screenshot-tag">1280x800 Sandbox Snapshot</span>
+                      <button type="button" class="btn btn-secondary btn-sm" onclick="expandScreenshotModal()" style="padding: 0.2rem 0.5rem; font-size: 0.72rem;">🔍 Enlarge</button>
+                    </div>
+                  </div>
+                  <div class="screenshot-img-wrap" id="liveScreenshotWrap">
+                    <img id="liveScreenshotImg" src="" alt="Live Sandboxed Render Screenshot" style="display: block; width: 100%; height: auto; border-radius: 0 0 var(--radius-sm) var(--radius-sm);">
+                    <div id="liveScreenshotPlaceholder" style="display: none; padding: 3rem 1rem; text-align: center; color: var(--text-dim);">
+                      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin: 0 auto 0.75rem; opacity: 0.5;">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                        <line x1="2" y1="2" x2="22" y2="22"></line>
+                      </svg>
+                      <p style="font-size: 0.9rem; margin: 0;">Screenshot unavailable (Website unreachable or blocked by security guardrail).</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Threat Intelligence & Network Profile Grid -->
+                <div class="result-section">
+                  <div class="result-section-title">Threat Intelligence & Network Diagnostics</div>
+                  <div class="website-profile-grid" id="liveNetworkProfileGrid"></div>
+                </div>
+
+                <!-- DOM Content Forensics Metrics -->
+                <div class="result-section">
+                  <div class="result-section-title">Rendered DOM Forensics & Elements Breakdown</div>
+                  <div class="dom-metrics-grid" id="liveDomMetricsGrid"></div>
+                </div>
+
+                <!-- Evidence & Warning Findings Dossier -->
+                <div class="result-section">
+                  <div class="result-section-title">Forensic Findings & Concrete Evidence Dossier</div>
+                  <div id="liveFindingsContainer" style="display: flex; flex-direction: column; gap: 0.75rem;"></div>
+                </div>
+
+                <!-- Recommended Safety Actions -->
+                <div class="result-section">
+                  <div class="result-section-title">Actionable Safety Guidance</div>
+                  <ul class="actions-list" id="liveActionsList"></ul>
+                </div>
+
+                <!-- Audit Disclaimer -->
+                <div class="disclaimer-text" id="liveSecurityDisclaimer">
+                  <strong>Sandbox Execution Guarantee:</strong> Evaluated passively inside a disposable, ephemeral browser sandbox with strict SSRF controls. No ambient credentials or cookies were transmitted.
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ========================================================
+             3. SMS SCAM DETECTOR SECTION
+             ======================================================== -->
+        <section id="section-sms-detector" class="page-section">
+          <div class="section-header">
+            <div class="section-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <span>Natural Language Threat Inspection</span>
+            </div>
+            <h2>SMS Scam Detector</h2>
+            <p>Paste suspicious SMS, WhatsApp messages, or emails. SCAM GUARD AI breaks down urgency, credential demands, and impersonation triggers using weighted heuristic NLP.</p>
+          </div>
+
+          <div class="cyber-card">
+            <!-- Preset Samples -->
+            <div class="presets-container">
+              <span class="preset-chip-label">Try Real Scenarios:</span>
+              <button class="preset-chip" onclick="loadSmsSample('electricity')">⚡ Electricity Cutoff</button>
+              <button class="preset-chip" onclick="loadSmsSample('bank_kyc')">🏦 Bank KYC Block</button>
+              <button class="preset-chip" onclick="loadSmsSample('lottery')">🎁 KBC Lottery Prize</button>
+              <button class="preset-chip" onclick="loadSmsSample('job_scam')">💼 Telegram Task Job</button>
+              <button class="preset-chip" onclick="loadSmsSample('otp_trap')">🔑 OTP Verification Trap</button>
+              <button class="preset-chip" onclick="loadSmsSample('genuine_bank')">✅ Genuine Bank Debit</button>
+              <button class="preset-chip" onclick="loadSmsSample('family_message')">💬 Normal Message</button>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="smsInput">Suspicious SMS / Message Text:</label>
+              <textarea id="smsInput" class="form-textarea" placeholder="Paste the message content here (e.g. 'Dear customer, your electricity power will be disconnected tonight at 9:30 PM due to unpaid bill. Immediately call 9876543210...')"></textarea>
+            </div>
+
+            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+              <button class="btn btn-primary" id="btnAnalyzeSms" onclick="analyzeSMS()">
+                <div class="spinner" id="smsSpinner"></div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <span>Analyze Message</span>
+              </button>
+              <button class="btn btn-secondary btn-sm" onclick="clearSmsInput()">Clear Text</button>
+            </div>
+
+            <!-- SMS Results Box -->
+            <div class="results-box" id="smsResults">
+              <div class="result-card">
+                <div class="result-header">
+                  <div>
+                    <span class="badge-risk" id="smsRiskBadge">HIGH RISK</span>
+                    <p id="smsSummaryStatement" style="color: #fff; font-size: 0.95rem; margin-top: 0.5rem;"></p>
+                  </div>
+                  <div class="score-meter-wrap">
+                    <div>
+                      <div class="score-number" id="smsRiskScore">0</div>
+                      <div style="font-size: 0.72rem; color: var(--text-dim); text-align: right;">THREAT SCORE / 100</div>
+                    </div>
+                    <div class="score-bar-bg">
+                      <div class="score-bar-fill" id="smsScoreBar"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Complete Summary & Message Threat Intelligence -->
+                <div class="entity-intelligence-card" id="smsEntityCard" style="margin-top: 1rem;">
+                  <div class="entity-card-header">
+                    <div class="entity-card-title">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                      </svg>
+                      <span>Complete Summary & Threat Intelligence</span>
+                    </div>
+                    <span class="entity-category-pill" id="smsEntityCategory">Message Threat Analysis</span>
+                  </div>
+                  <div class="entity-info-grid">
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">📌</span>
+                        <strong>What It Is About</strong>
+                      </div>
+                      <div class="info-item-content" id="smsWhatItIsAbout">Loading threat profile...</div>
+                    </div>
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">🎯</span>
+                        <strong>Why It Is Used</strong>
+                      </div>
+                      <div class="info-item-content" id="smsWhyItIsUsed">Loading manipulation intent...</div>
+                    </div>
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">⚙️</span>
+                        <strong>What It Is For</strong>
+                      </div>
+                      <div class="info-item-content" id="smsWhatItIsFor">Loading fraud objective...</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Score formula explanation -->
+                <div class="result-section">
+                  <div class="result-section-title">Score Calculation & Mathematical Breakdown</div>
+                  <p id="smsScoreExplanation" style="font-size: 0.85rem; color: #94a3b8;"></p>
+                  <div id="smsBreakdownList" style="margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.82rem; color: #cbd5e1;"></div>
+                </div>
+
+                <!-- Suspicious phrases -->
+                <div class="result-section">
+                  <div class="result-section-title">Suspicious Phrases & Triggers Found</div>
+                  <div class="phrases-list" id="smsPhrasesList"></div>
+                </div>
+
+                <!-- Recommended safety actions -->
+                <div class="result-section">
+                  <div class="result-section-title">Recommended Safety Actions</div>
+                  <ul class="actions-list" id="smsActionsList"></ul>
+                </div>
+
+                <div class="disclaimer-text">
+                  <strong>Important Notice:</strong> Heuristic analysis checks for known threat patterns. SCAM GUARD AI will never claim an unflagged message is "guaranteed safe", because novel or targeted scams may adapt. Always exercise personal vigilance.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ========================================================
+             4. PHONE NUMBER SCAM INSPECTOR SECTION
+             ======================================================== -->
+        <section id="section-phone-checker" class="page-section">
+          <div class="section-header">
+            <div class="section-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>Caller ID & Smishing Sender Verification</span>
+            </div>
+            <h2>Phone Number Inspector</h2>
+            <p>Inspect suspicious mobile numbers, WhatsApp sender numbers, or SMS sender headers to detect personal SIM impersonation traps.</p>
+          </div>
+
+          <div class="cyber-card">
+            <!-- Phone Presets -->
+            <div class="presets-container">
+              <span class="preset-chip-label">Test Numbers:</span>
+              <button class="preset-chip" onclick="loadPhoneSample('personal_mobile')">🚨 Personal Mobile (+91-98765-43210)</button>
+              <button class="preset-chip" onclick="loadPhoneSample('international_wangiri')">🚨 High-Risk International (+92-300-1234567)</button>
+              <button class="preset-chip" onclick="loadPhoneSample('registered_header')">✅ Registered Bank SMS Header (AD-SBIIN)</button>
+              <button class="preset-chip" onclick="loadPhoneSample('toll_free')">✅ Standard Toll-Free (1800-123-4567)</button>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="phoneInput">Phone Number or Sender ID:</label>
+              <input type="text" id="phoneInput" class="form-control" placeholder="e.g. +91-9876543210 or AD-SBIIN">
+            </div>
+
+            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+              <button class="btn btn-primary" id="btnAnalyzePhone" onclick="analyzePhone()">
+                <div class="spinner" id="phoneSpinner"></div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>Inspect Phone Number</span>
+              </button>
+              <button class="btn btn-secondary btn-sm" onclick="clearPhoneInput()">Clear</button>
+            </div>
+
+            <!-- Phone Results Box -->
+            <div class="results-box" id="phoneResults">
+              <div class="result-card">
+                <div class="result-header">
+                  <div>
+                    <span class="badge-risk" id="phoneRiskBadge">SUSPICIOUS</span>
+                    <p id="phoneSummaryStatement" style="color: #fff; font-size: 0.95rem; margin-top: 0.5rem;"></p>
+                    <div style="font-size: 0.8rem; color: var(--text-dim); margin-top: 0.25rem;">
+                      Number Classification: <strong id="phoneNumberType" style="color: var(--cyan-accent);"></strong>
+                    </div>
+                  </div>
+                  <div class="score-meter-wrap">
+                    <div>
+                      <div class="score-number" id="phoneRiskScore">45</div>
+                      <div style="font-size: 0.72rem; color: var(--text-dim); text-align: right;">THREAT SCORE / 100</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Complete Summary & Telecom Entity Intelligence -->
+                <div class="entity-intelligence-card" id="phoneEntityCard" style="margin-top: 1rem;">
+                  <div class="entity-card-header">
+                    <div class="entity-card-title">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                      </svg>
+                      <span>Complete Summary & Telecom Intelligence</span>
+                    </div>
+                    <span class="entity-category-pill" id="phoneEntityCategory">Telecom Routing Analysis</span>
+                  </div>
+                  <div class="entity-info-grid">
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">📌</span>
+                        <strong>What It Is About</strong>
+                      </div>
+                      <div class="info-item-content" id="phoneWhatItIsAbout">Loading number profile...</div>
+                    </div>
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">🎯</span>
+                        <strong>Why It Is Used</strong>
+                      </div>
+                      <div class="info-item-content" id="phoneWhyItIsUsed">Loading telecommunication channel...</div>
+                    </div>
+                    <div class="entity-info-item">
+                      <div class="info-item-label">
+                        <span class="info-icon">⚙️</span>
+                        <strong>What It Is For</strong>
+                      </div>
+                      <div class="info-item-content" id="phoneWhatItIsFor">Loading operational usage...</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="result-section">
+                  <div class="result-section-title">Telecom & Authority Forensics</div>
+                  <div id="phoneFindingsContainer" style="display: flex; flex-direction: column; gap: 0.5rem;"></div>
+                </div>
+
+                <div class="result-section">
+                  <div class="result-section-title">Caller Safety Recommendations</div>
+                  <ul class="actions-list" id="phoneActionsList"></ul>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ========================================================
+             5. AI VOICE SCAM ANALYZER SECTION
+             ======================================================== -->
+        <section id="section-voice-analyzer" class="page-section">
+          <div class="section-header">
+            <div class="section-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+              </svg>
+              <span>Acoustic Parameter & Keyword Inspection</span>
+            </div>
+            <h2>AI Voice Scam Analyzer</h2>
+            <p>Upload a suspicious voice note or voicemail recording, or test preloaded digital arrest and voice kidnapping extortion scenarios.</p>
+          </div>
+
+          <div class="cyber-card" style="border-left: 4px solid var(--cyan-accent); background: rgba(0, 240, 255, 0.04);">
+            <div style="display: flex; gap: 0.75rem; align-items: flex-start;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--cyan-accent); flex-shrink: 0;">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+              <div>
+                <h4 style="color: #fff; margin-bottom: 0.35rem;">Scientific Transparency & Experimental Status</h4>
+                <p style="font-size: 0.88rem; color: #cbd5e1;">
+                  Reliable acoustic deepfake and voice cloning detection requires a validated deep neural network (such as RawNet2 or AASIST spectral models) trained on massive multi-speaker datasets. In this threat evaluation architecture, SCAM GUARD AI demonstrates the audio extraction pipeline (WAV header inspection, sample rate, bit-depth, duration) combined with transcript-level threat keyword scanning.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cyber-card">
+            <div class="card-header-row">
+              <div class="card-title-group">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                </svg>
+                <h3>Audio File Upload or Demonstration Sample</h3>
+              </div>
+            </div>
+
+            <div class="presets-container">
+              <span class="preset-chip-label">Simulate Voice Call Scenarios:</span>
+              <button class="preset-chip" onclick="simulateVoiceTest('digital_arrest')">🎙️ Digital Arrest Police Threat</button>
+              <button class="preset-chip" onclick="simulateVoiceTest('kidnap_panic')">🎙️ Fake Family Kidnap / Bail</button>
+              <button class="preset-chip" onclick="simulateVoiceTest('normal_voicemail')">🎙️ Benign Clinic Appointment</button>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="voiceFileInput">Upload Audio File (Supported: .wav, .mp3, .m4a, .ogg):</label>
+              <input type="file" id="voiceFileInput" class="form-control" accept=".wav,.mp3,.m4a,.ogg,.aac">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="voiceTranscriptInput">Call Transcript or Spoken Words (Optional):</label>
+              <textarea id="voiceTranscriptInput" class="form-textarea" placeholder="Paste what the caller said (e.g. 'You are under digital arrest by Mumbai Police, stay on video call...')" style="min-height: 80px;"></textarea>
+            </div>
+
+            <div style="display: flex; gap: 1rem;">
+              <button class="btn btn-primary" id="btnAnalyzeVoice" onclick="analyzeVoiceFile()">
+                <div class="spinner" id="voiceSpinner"></div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                  <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                </svg>
+                <span>Run Acoustic & Threat Analysis</span>
+              </button>
+              <button class="btn btn-secondary btn-sm" onclick="clearVoiceInput()">Reset</button>
+            </div>
+
+            <div class="results-box" id="voiceResults">
+              <div class="result-card">
+                <div class="result-header">
+                  <div>
+                    <span class="badge-risk" id="voiceRiskBadge">EXPERIMENTAL ANALYSIS</span>
+                    <p id="voiceSummaryStatement" style="color: #fff; font-size: 0.95rem; margin-top: 0.5rem;"></p>
+                  </div>
+                  <div class="score-meter-wrap">
+                    <div>
+                      <div class="score-number" id="voiceRiskScore">30</div>
+                      <div style="font-size: 0.72rem; color: var(--text-dim); text-align: right;">THREAT SCORE</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="result-section">
+                  <div class="result-section-title">Acoustic & Header Forensics</div>
+                  <div id="voiceMetadataContainer" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.75rem; background: rgba(0,0,0,0.25); padding: 1rem; border-radius: var(--radius-sm);"></div>
+                </div>
+
+                <div class="result-section">
+                  <div class="result-section-title">Extortion & Coercion Keywords Detected</div>
+                  <div class="phrases-list" id="voiceKeywordsList"></div>
+                </div>
+
+                <div class="result-section">
+                  <div class="result-section-title">Emergency Recommendations for Voice Scams</div>
+                  <ul class="actions-list" id="voiceActionsList"></ul>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ========================================================
+             6. UPI PAYMENT SAFETY SECTION
+             ======================================================== -->
+        <section id="section-upi-safety" class="page-section">
+          <div class="section-header">
+            <div class="section-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                <line x1="1" y1="10" x2="23" y2="10"></line>
+              </svg>
+              <span>Transaction Shield & Interactive Validator</span>
+            </div>
+            <h2>UPI Payment Safety Suite</h2>
+            <p>Evaluate your impending transaction before typing your PIN. Remember: SCAM GUARD AI NEVER requests or stores your PIN, OTP, or banking password.</p>
+          </div>
+
+          <div class="alert-banner" style="border-left-color: var(--danger-red); background: rgba(239, 68, 68, 0.08);">
+            <div class="alert-banner-text">
+              <strong style="color: #fca5a5; font-size: 0.95rem;">THE GOLDEN UPI RULE:</strong><br>
+              UPI PIN is entered <strong>ONLY to SEND (debit) money</strong>. You NEVER need to enter your PIN or scan a QR code to RECEIVE money.
+            </div>
+          </div>
+
+          <!-- Interactive Pre-Payment Checklist -->
+          <div class="cyber-card highlight">
+            <div class="card-header-row">
+              <div class="card-title-group">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 11 12 14 22 4"></polyline>
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+                <h3>Pre-Transaction Safety Checklist</h3>
+              </div>
+              <span style="font-size: 0.8rem; color: var(--cyan-accent);">Toggle any statements that apply to you</span>
+            </div>
+
+            <div class="checklist-item">
+              <div class="checklist-info">
+                <h5>1. Is someone claiming you must enter your UPI PIN to "receive" or "collect" money?</h5>
+                <p>Example: An OLX buyer or refund agent says: "Enter your PIN to verify receiving Rs 5,000."</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="checkPinReceive" onchange="evaluateChecklist()">
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="checklist-item">
+              <div class="checklist-info">
+                <h5>2. Did the person instruct you to install AnyDesk, TeamViewer, or QuickSupport?</h5>
+                <p>Fraudsters use remote screen access apps to view OTPs and control your payment apps.</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="checkRemoteApp" onchange="evaluateChecklist()">
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="checklist-item">
+              <div class="checklist-info">
+                <h5>3. Are you scanning a QR code sent to you over WhatsApp, Telegram, or SMS?</h5>
+                <p>QR codes generated by strangers are almost always debit requests disguised as payment vouchers.</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="checkScanQr" onchange="evaluateChecklist()">
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="checklist-item">
+              <div class="checklist-info">
+                <h5>4. Did you find this recipient / helpline number through a Google Maps or Google Search listing?</h5>
+                <p>Scammers maliciously edit contact numbers of banks, couriers, and wine shops on public search maps.</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="checkGoogleNum" onchange="evaluateChecklist()">
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="checklist-item">
+              <div class="checklist-info">
+                <h5>5. Is the person creating urgent pressure ("Hurry, deal expires in 2 minutes")?</h5>
+                <p>Psychological pressure prevents you from verifying the account name on your UPI screen.</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="checkUrgentPressure" onchange="evaluateChecklist()">
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <!-- Instant Checklist Verdict -->
+            <div id="checklistVerdictBox" style="margin-top: 1.5rem; display: none;">
+              <div style="background: rgba(0,0,0,0.3); border-radius: var(--radius-md); padding: 1.25rem; border: 1px solid var(--border-color);">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                  <span class="badge-risk" id="checklistBadge">SAFE TRANSACTION</span>
+                  <div style="font-size: 0.85rem; color: var(--text-dim);" id="checklistRiskScoreText">Risk Score: 0/100</div>
+                </div>
+                <div id="checklistWarningsList" style="display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1rem;"></div>
+                <div style="font-size: 0.78rem; color: #94a3b8; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 0.75rem;">
+                  <strong>NPCI Rule:</strong> If any red flag is active, DO NOT proceed with this transaction. Contact your bank directly via the phone number printed on the back of your debit card.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========================================================
+             7. COMMUNITY SCAM REPORTS SECTION
+             ======================================================== -->
+        <section id="section-community-reports" class="page-section">
+          <div class="section-header">
+            <div class="section-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+              </svg>
+              <span>Crowdsourced Cyber Intelligence</span>
+            </div>
+            <h2>Community Scam Reports</h2>
+            <p>Review community-submitted scam attempts or report a suspicious number, link, or scam pattern. All reports are moderated to protect community privacy.</p>
+          </div>
+
+          <div class="cyber-card highlight">
+            <div class="alert-banner info-banner" style="margin-bottom: 1.25rem;">
+              <div class="alert-banner-text">
+                <strong>Strict Privacy Policy:</strong> Do NOT submit personal passwords, full bank account numbers, OTPs, or private contact details. Reports are marked <em>'Pending Moderation'</em> until reviewed.
+              </div>
+              <button class="btn btn-primary btn-sm" onclick="openReportModal()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+                <span>Submit New Report</span>
+              </button>
+            </div>
+
+            <div class="reports-toolbar">
+              <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+                <label style="font-size: 0.85rem; color: var(--text-muted);">Category Filter:</label>
+                <select id="reportCategoryFilter" class="form-select" style="width: auto; padding: 0.45rem 1rem;" onchange="loadReports()">
+                  <option value="All">All Categories</option>
+                  <option value="SMS Phishing (Smishing)">SMS Phishing</option>
+                  <option value="Phishing Website Link">Phishing Website Link</option>
+                  <option value="Part-time Job / Task Scam">Job / Task Scam</option>
+                  <option value="UPI Payment Fraud">UPI Fraud</option>
+                  <option value="Digital Arrest / Impersonation">Digital Arrest</option>
+                </select>
+              </div>
+
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <input type="text" id="reportSearchInput" class="form-control" placeholder="Search reports..." style="padding: 0.45rem 0.85rem; width: 220px;" onkeyup="handleReportSearch(event)">
+                <button class="btn btn-secondary btn-sm" onclick="loadReports()">Search</button>
+              </div>
+            </div>
+
+            <div class="reports-list" id="communityReportsContainer"></div>
+          </div>
+        </section>
+
+        <!-- ========================================================
+             8. SCAM AWARENESS CENTRE SECTION
+             ======================================================== -->
+        <section id="section-awareness-centre" class="page-section">
+          <div class="section-header">
+            <div class="section-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+              <span>Documented Indian Cybercrime Cases & Advisories</span>
+            </div>
+            <h2>Scam Awareness Centre</h2>
+            <p>Verified case studies and educational breakdowns drawn from official advisories by the Ministry of Home Affairs (MHA), Central Bureau of Investigation (CBI), and Reserve Bank of India (RBI).</p>
+          </div>
+
+          <div class="cyber-card" style="background: linear-gradient(135deg, rgba(0, 240, 255, 0.08), rgba(59, 130, 246, 0.08)); border-color: var(--cyan-accent);">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem;">
+              <div>
+                <h3 style="color: #fff; font-size: 1.25rem;">National Cyber Crime Reporting Infrastructure</h3>
+                <p style="color: var(--text-muted); font-size: 0.88rem; margin-top: 0.25rem;">
+                  If you have been a victim of cyber fraud or financial extortion in India, report within the <strong>"Golden Hour" (first 2 to 3 hours)</strong> to freeze diverted funds.
+                </p>
+              </div>
+              <div style="display: flex; gap: 0.75rem;">
+                <a href="tel:1930" class="btn btn-primary">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                  <span>Dial 1930 Helpline</span>
+                </a>
+                <a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <span>cybercrime.gov.in</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cases-grid" id="educationalCasesContainer"></div>
+        </section>
+
+        <!-- ========================================================
+             9. SETTINGS & PRIVACY SECTION
+             ======================================================== -->
+        <section id="section-settings" class="page-section">
+          <div class="section-header">
+            <div class="section-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+              </svg>
+              <span>System Configuration & Transparency</span>
+            </div>
+            <h2>Settings & Privacy</h2>
+            <p>Understand how SCAM GUARD AI evaluates risks, safeguards user privacy, and handles diagnostic telemetry.</p>
+          </div>
+
+          <div class="cyber-card">
+            <h4 style="color: #fff; margin-bottom: 0.75rem;">1. Detection Algorithm & Formula Architecture</h4>
+            <p style="font-size: 0.88rem; color: #cbd5e1; margin-bottom: 1rem;">
+              The engine combines weighted threat scoring across distinct risk categories (Urgency, Credential Harvesting, Financial Lure, Fake Job Offers, Impersonation, Structural Link Anomalies, and Caller ID forensics).
+            </p>
+            <div style="background: rgba(0,0,0,0.3); padding: 1rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.82rem; color: var(--cyan-accent); margin-bottom: 1rem;">
+              Score = min(100, Σ [ Category_Weight × (1 + 0.2 × (Triggers - 1)) ] + URL_Penalty + Combo_Multipliers - Benign_Dampeners)
+            </div>
+          </div>
+
+          <div class="cyber-card">
+            <h4 style="color: #fff; margin-bottom: 0.75rem;">2. Privacy & Data Handling Guarantee</h4>
+            <ul class="actions-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>No Message Archiving:</strong> Analyzed SMS and URL inputs are processed in-memory and NOT stored in the database. Only anonymous aggregate counter metrics are recorded.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Zero Sensitive Credentials:</strong> The system NEVER requests, reads, or stores passwords, OTPs, or UPI PINs.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Offline Local Execution:</strong> Operates entirely on your local machine using Flask and SQLite—no cloud subscriptions, no external tracking cookies.</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- MODAL: SUBMIT COMMUNITY SCAM REPORT -->
+  <div class="modal-overlay" id="reportModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeReportModal()">&times;</button>
+      <div class="card-header-row" style="margin-bottom: 1rem;">
+        <div class="card-title-group">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--cyan-accent);">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <h3>Report a Suspicious Scam</h3>
+        </div>
+      </div>
+
+      <div class="alert-banner info-banner" style="margin-bottom: 1rem; padding: 0.6rem 0.9rem;">
+        <div class="alert-banner-text" style="font-size: 0.8rem;">
+          <strong>Warning:</strong> NEVER post your personal PIN, password, or bank account. All reports are labeled as <em>'Pending Moderation'</em> until reviewed.
+        </div>
+      </div>
+
+      <form id="communityReportForm" onsubmit="submitCommunityReport(event)">
+        <div class="form-group">
+          <label class="form-label">Scam Category *</label>
+          <select id="modalReportCategory" class="form-select" required>
+            <option value="">Select Category...</option>
+            <option value="SMS Phishing (Smishing)">SMS Phishing (Smishing)</option>
+            <option value="Phishing Website Link">Phishing Website Link</option>
+            <option value="UPI Payment Fraud">UPI Payment Fraud</option>
+            <option value="Part-time Job / Task Scam">Part-time Job / Task Scam</option>
+            <option value="Digital Arrest / Impersonation">Digital Arrest / Impersonation</option>
+            <option value="Electricity / Bill Threat">Electricity / Bill Disconnection</option>
+            <option value="Other Online Scam">Other Online Scam</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Brief Incident Title *</label>
+          <input type="text" id="modalReportTitle" class="form-control" placeholder="e.g. Fake Electricity SMS with personal mobile number" required maxlength="100">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Suspicious Entity (Phone / Website / Handle / VPA)</label>
+          <input type="text" id="modalReportEntity" class="form-control" placeholder="e.g. +91-98765-XXXXX or suspicious-portal.xyz" maxlength="100">
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div class="form-group">
+            <label class="form-label">Date of Incident *</label>
+            <input type="date" id="modalReportDate" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">City / State</label>
+            <input type="text" id="modalReportLocation" class="form-control" placeholder="e.g. Bengaluru, Karnataka" maxlength="60">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Detailed Description of Suspicious Activity *</label>
+          <textarea id="modalReportDesc" class="form-textarea" placeholder="Describe the scam: how they contacted you, what they claimed, and what red flags you noticed. Do NOT include your own private credentials." required maxlength="800" style="min-height: 90px;"></textarea>
+        </div>
+
+        <div style="display: flex; justify-content: flex-end; gap: 0.75rem; margin-top: 1rem;">
+          <button type="button" class="btn btn-secondary" onclick="closeReportModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="btnSubmitReport">
+            <span>Submit Report</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- SCREENSHOT ENLARGE MODAL (LIGHTBOX) -->
+  <div class="modal-backdrop" id="screenshotModal" onclick="closeScreenshotModal(event)">
+    <div class="modal-box" style="max-width: 90vw; width: 1100px; padding: 1.25rem;" onclick="event.stopPropagation()">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+        <h4 style="color: #fff; margin: 0; font-size: 1.05rem;">Sandboxed Render Snapshot (1280x800)</h4>
+        <button type="button" class="btn btn-secondary btn-sm" onclick="closeScreenshotModal()">Close ✕</button>
+      </div>
+      <div style="max-height: 80vh; overflow: auto; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); background: #000;">
+        <img id="modalScreenshotImg" src="" alt="Enlarged Sandboxed Screenshot" style="width: 100%; height: auto; display: block;">
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/script.js?v=2.5"></script>
+</body>
+</html>
