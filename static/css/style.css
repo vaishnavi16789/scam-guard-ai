@@ -1827,3 +1827,28 @@ code, pre, .mono-text, #omniRiskScore {
 .sidebar .nav-item:hover {
   color: #ffffff;
 }
+
+/* Fix result-card light surface text & narrative box contrast */
+.result-card,
+.result-card .result-header,
+.result-card .result-header h2,
+.result-card .result-header h3,
+.result-card #omniSafetyVerdict,
+.result-card .narrative-box,
+.result-card #omniNarrativeBox,
+.result-card #omniNarrativeBox *,
+.result-card .findings-list li,
+.result-card .actions-list li {
+  color: #0f172a;
+}
+
+/* Keep crisp light text inside dark entity-intelligence & profile subcards */
+.entity-intelligence-card,
+.entity-intelligence-card h3,
+.entity-intelligence-card h4,
+.entity-intelligence-card p,
+.entity-intelligence-card span,
+.website-profile-card,
+.website-profile-card * {
+  color: #f8fafc;
+}
