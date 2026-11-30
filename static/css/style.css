@@ -1852,3 +1852,15 @@ code, pre, .mono-text, #omniRiskScore {
 .website-profile-card * {
   color: #f8fafc;
 }
+
+/* Make SUSPICIOUS (.badge-risk.warning) red as requested */
+.badge-risk.warning {
+  background: rgba(220, 38, 38, 0.12) !important;
+  color: #dc2626 !important;
+  border-color: #dc2626 !important;
+}
+
+.result-header h3,
+#omniSafetyVerdict {
+  color: #0f172a !important;
+}
