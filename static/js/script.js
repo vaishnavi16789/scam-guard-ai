@@ -295,6 +295,7 @@ function renderUniversalResult(type, res) {
   }
 
   verdict.textContent = res.safety_verdict || res.summary_statement || "Threat Analysis Completed";
+  verdict.style.color = (res.badge_class === "danger" || res.badge_class === "warning") ? "#dc2626" : "#0f172a";
 
   // Score
   scoreNum.textContent = res.risk_score;

@@ -1860,7 +1860,6 @@ code, pre, .mono-text, #omniRiskScore {
   border-color: #dc2626 !important;
 }
 
-.result-header h3,
-#omniSafetyVerdict {
-  color: #0f172a !important;
+.result-header h3 {
+  color: #0f172a;
 }
