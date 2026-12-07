@@ -626,6 +626,19 @@ function renderSmsResult(res) {
   renderEntityIntelligenceCard("sms", res, "Message Threat Analysis");
 
   explanation.textContent = res.score_calculation_explanation;
+  if (res.verification_layers && res.verification_layers.length > 0) {
+    explanation.innerHTML = `<div>${escapeHTML(res.score_calculation_explanation)}</div>` +
+      `<div style="margin-top:0.75rem; padding:0.75rem; background:#f8fafc; border:1px solid #cbd5e1; border-radius:6px;">
+        <strong style="color:#0f172a; font-size:0.84rem; display:block; margin-bottom:0.4rem;">Multi-Verification Layer</strong>` +
+        res.verification_layers.map(v => {
+          const c = v.status === "FAIL" ? "#dc2626" : (v.status === "WARN" ? "#d97706" : "#059669");
+          return `<div style="display:flex; justify-content:space-between; font-size:0.8rem; padding:0.25rem 0; border-top:1px solid #e2e8f0;">
+            <span style="color:#0f172a; font-weight:600;">${escapeHTML(v.layer)}</span>
+            <span style="color:${c}; font-weight:700;">${escapeHTML(v.status)}</span>
+          </div><div style="font-size:0.76rem; color:#475569; margin-bottom:0.2rem;">${escapeHTML(v.detail)}</div>`;
+        }).join("") +
+      `</div>`;
+  }
   breakdownList.innerHTML = "";
   if (res.score_breakdown && res.score_breakdown.length > 0) {
     res.score_breakdown.forEach(item => {
@@ -742,17 +755,30 @@ function renderPhoneResult(res) {
   renderEntityIntelligenceCard("phone", res, "Telecom Identifier Analysis");
 
   findingsContainer.innerHTML = "";
+  if (res.verification_layers && res.verification_layers.length > 0) {
+    const layerBox = document.createElement("div");
+    layerBox.style.cssText = "margin-bottom: 1rem; padding: 0.85rem 1rem; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px;";
+    layerBox.innerHTML = `<strong style="color: #0f172a; font-size: 0.85rem; display: block; margin-bottom: 0.5rem;">Multi-Verification Layer</strong>` +
+      res.verification_layers.map(v => {
+        const c = v.status === "FAIL" ? "#dc2626" : (v.status === "WARN" ? "#d97706" : "#059669");
+        return `<div style="display:flex; justify-content:space-between; align-items:center; padding:0.35rem 0; border-top:1px solid #e2e8f0; font-size:0.82rem;">
+          <span style="color:#0f172a; font-weight:600;">${escapeHTML(v.layer)}</span>
+          <span style="color:${c}; font-weight:700;">${escapeHTML(v.status)}</span>
+        </div><div style="font-size:0.78rem; color:#475569; margin-bottom:0.25rem;">${escapeHTML(v.detail)}</div>`;
+      }).join("");
+    findingsContainer.appendChild(layerBox);
+  }
   if (res.findings && res.findings.length > 0) {
     res.findings.forEach(f => {
       const item = document.createElement("div");
       const borderColor = f.severity === "critical" || f.severity === "high" ? "var(--danger-red)" : (f.severity === "medium" ? "var(--warning-amber)" : "var(--success-green)");
-      item.style.cssText = `background: rgba(0,0,0,0.25); padding: 0.85rem 1rem; border-radius: var(--radius-sm); border-left: 3px solid ${borderColor};`;
+      item.style.cssText = `background: #f8fafc; padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid #e2e8f0; border-left: 3px solid ${borderColor};`;
       item.innerHTML = `
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
-          <strong style="color: #fff; font-size: 0.88rem;">${escapeHTML(f.indicator)}</strong>
+          <strong style="color: #0f172a; font-size: 0.88rem;">${escapeHTML(f.indicator)}</strong>
           <span style="font-size: 0.72rem; text-transform: uppercase; color: ${borderColor}; font-weight: 700;">${escapeHTML(f.severity)}</span>
         </div>
-        <p style="font-size: 0.82rem; color: #94a3b8; margin: 0;">${escapeHTML(f.detail)}</p>
+        <p style="font-size: 0.82rem; color: #475569; margin: 0;">${escapeHTML(f.detail)}</p>
       `;
       findingsContainer.appendChild(item);
     });

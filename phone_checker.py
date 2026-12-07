@@ -174,6 +174,23 @@ class PhoneNumberChecker:
         )
 
         recommendations = self._generate_phone_recommendations(risk_level, number_type)
+        verification_layers = [
+            {
+                "layer": "Layer 1: Format & Carrier Prefix",
+                "status": "PASS" if ("Official" in number_type or "Valid" in number_type) else ("FAIL" if risk_score >= 60 else "WARN"),
+                "detail": f"Classified as {number_type} ({origin})."
+            },
+            {
+                "layer": "Layer 2: TRAI / Institutional Registry",
+                "status": "PASS" if ("Official" in number_type or "DLT" in number_type or "Helpline" in number_type) else "WARN",
+                "detail": "Verified institutional/DLT format." if ("Official" in number_type or "DLT" in number_type or "Helpline" in number_type) else "Not a registered enterprise DLT header or official helpline."
+            },
+            {
+                "layer": "Layer 3: Scam & Spoofing Heuristics",
+                "status": "FAIL" if risk_score >= 60 else ("WARN" if risk_score >= 25 else "PASS"),
+                "detail": f"{len(findings)} indicator(s) evaluated; composite risk score {risk_score}/100."
+            }
+        ]
 
         return {
             "submitted_number": num_str,
@@ -191,6 +208,7 @@ class PhoneNumberChecker:
             "summary_statement": summary,
             "summary_narrative": narrative,
             "findings": findings,
+            "verification_layers": verification_layers,
             "safety_recommendations": recommendations
         }
 

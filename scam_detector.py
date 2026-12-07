@@ -209,6 +209,23 @@ class SMSScamDetector:
 
         recommendations = self._generate_recommendations(risk_level, matched_categories, extracted_urls, extracted_phones)
         feature_vector = self.extract_feature_vector(text, matched_categories, extracted_urls, extracted_phones)
+        verification_layers = [
+            {
+                "layer": "Layer 1: Linguistic & Urgency Analysis",
+                "status": "FAIL" if (has_urgency or has_credential or has_impersonation) else "PASS",
+                "detail": f"Detected {len(suspicious_phrases)} suspicious phrase(s) across {len(matched_categories)} threat category(ies)." if suspicious_phrases else "No high-pressure urgency or credential harvesting phrases detected."
+            },
+            {
+                "layer": "Layer 2: Embedded URL & Phone Cross-Check",
+                "status": "WARN" if (extracted_urls or extracted_phones) else "PASS",
+                "detail": f"Found {len(extracted_urls)} URL(s) and {len(extracted_phones)} phone number(s) inside message." if (extracted_urls or extracted_phones) else "No external links or callback numbers embedded."
+            },
+            {
+                "layer": "Layer 3: Composite Threat Scoring",
+                "status": "FAIL" if risk_score >= 60 else ("WARN" if risk_score >= 25 else "PASS"),
+                "detail": f"Final weighted risk score: {risk_score}/100 ({risk_level})."
+            }
+        ]
 
         return {
             "risk_level": risk_level,
@@ -229,6 +246,7 @@ class SMSScamDetector:
             "matched_categories": matched_categories,
             "extracted_urls": extracted_urls,
             "extracted_phones": extracted_phones,
+            "verification_layers": verification_layers,
             "recommended_actions": recommendations,
             "feature_vector_ml_ready": feature_vector,
             "disclaimer": "SCAM GUARD AI provides heuristic risk assessments. Never claim absolute safety without independent verification through official channels."
