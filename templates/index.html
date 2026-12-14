@@ -46,16 +46,6 @@
           <span>Website Link Checker</span>
         </button>
 
-        <button class="nav-item" data-section="live-inspector">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-            <line x1="8" y1="21" x2="16" y2="21"></line>
-            <line x1="12" y1="17" x2="12" y2="21"></line>
-            <circle cx="12" cy="10" r="3"></circle>
-          </svg>
-          <span>Safe Live Inspector</span>
-        </button>
-
         <button class="nav-item" data-section="sms-detector">
           <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
@@ -70,16 +60,6 @@
             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
           </svg>
           <span>Phone Number Inspector</span>
-        </button>
-
-        <button class="nav-item" data-section="voice-analyzer">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
-            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
-            <line x1="12" y1="19" x2="12" y2="23"></line>
-            <line x1="8" y1="23" x2="16" y2="23"></line>
-          </svg>
-          <span>AI Voice Scam Analyzer</span>
         </button>
 
         <button class="nav-item" data-section="upi-safety">
@@ -259,10 +239,6 @@
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
                         <span>Copy Summary</span>
                       </button>
-                      <button type="button" class="btn btn-primary btn-sm" id="btnOmniEscalateLive" onclick="escalateToLiveInspection()" style="display: none;" title="Open URL in isolated sandbox browser worker">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><circle cx="12" cy="10" r="3"></circle></svg>
-                        <span>Inspect in Sandbox</span>
-                      </button>
                     </div>
                   </div>
                   <div class="score-meter-wrap">
@@ -434,27 +410,6 @@
               </div>
             </div>
 
-            <div class="quick-card" onclick="switchSection('live-inspector')">
-              <div>
-                <div class="quick-card-header">
-                  <div class="quick-icon" style="color: var(--cyan-accent);">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                      <line x1="8" y1="21" x2="16" y2="21"></line>
-                      <line x1="12" y1="17" x2="12" y2="21"></line>
-                      <circle cx="12" cy="10" r="3"></circle>
-                    </svg>
-                  </div>
-                  <h4>Safe Live Inspector</h4>
-                </div>
-                <p>Inspect suspect websites in an isolated, disposable browser sandbox. Renders visual DOM, intercepts SSRF, and captures live screenshot evidence.</p>
-              </div>
-              <div class="quick-card-action">
-                <span>Launch Live Sandbox</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
-              </div>
-            </div>
-
             <div class="quick-card" onclick="switchSection('sms-detector')">
               <div>
                 <div class="quick-card-header">
@@ -575,10 +530,6 @@
                       Inspected Host: <strong id="urlParsedHost" style="color: var(--cyan-accent); font-family: var(--font-mono);"></strong>
                     </div>
                     <div style="display: flex; gap: 0.5rem; align-items: center; margin-top: 0.65rem;">
-                      <button type="button" class="btn btn-outline-cyan btn-sm" onclick="escalateUrlToLiveInspection()" title="Open URL in isolated sandbox browser worker">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><circle cx="12" cy="10" r="3"></circle></svg>
-                        <span>Run Safe Live Inspection</span>
-                      </button>
                     </div>
                   </div>
                   <div class="score-meter-wrap">
@@ -660,186 +611,6 @@
         <!-- ========================================================
              SAFE LIVE WEBSITE INSPECTOR SECTION (SANDBOXED BROWSER)
              ======================================================== -->
-        <section id="section-live-inspector" class="page-section">
-          <div class="section-header">
-            <div class="section-tag">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                <line x1="8" y1="21" x2="16" y2="21"></line>
-                <line x1="12" y1="17" x2="12" y2="21"></line>
-                <circle cx="12" cy="10" r="3"></circle>
-              </svg>
-              <span>Disposable Sandboxed Browser Worker</span>
-            </div>
-            <h2>Safe Live Website Inspector</h2>
-            <p>
-              Inspect suspect websites inside an isolated, disposable browser sandbox with strict SSRF prevention, threat intelligence reputation, and passive visual/DOM forensics.
-            </p>
-          </div>
-
-          <!-- Sandbox Security Guarantees Banner -->
-          <div class="sandbox-security-banner">
-            <div class="security-banner-header">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--cyan-accent);">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-              </svg>
-              <strong>Active Sandbox Security Guarantees</strong>
-            </div>
-            <div class="security-guarantees-grid">
-              <div class="guarantee-item">
-                <span class="guarantee-icon">🛡️</span>
-                <div>
-                  <strong>SSRF Prevention Active</strong>
-                  <p>All hostnames and redirect targets are resolved and verified against private subnets (127.0.0.1, 10.x, 192.168.x, 169.254.169.254 metadata). Internal targets are blocked immediately.</p>
-                </div>
-              </div>
-              <div class="guarantee-item">
-                <span class="guarantee-icon">📦</span>
-                <div>
-                  <strong>Disposable Isolated Container</strong>
-                  <p>Each inspection executes in an ephemeral, single-use user data directory with all local storage, extensions, and ambient credentials disabled. Purged immediately on exit.</p>
-                </div>
-              </div>
-              <div class="guarantee-item">
-                <span class="guarantee-icon">👁️</span>
-                <div>
-                  <strong>Passive Non-Interactive Analysis</strong>
-                  <p>The worker strictly extracts rendered DOM and takes visual screenshots. It never submits forms, types passwords, triggers payments, or downloads binary files.</p>
-                </div>
-              </div>
-              <div class="guarantee-item">
-                <span class="guarantee-icon">🔄</span>
-                <div>
-                  <strong>Redirect Re-Validation</strong>
-                  <p>Every HTTP redirect hop is audited before following. Any attempt to redirect to an unverified or internal destination aborts the session.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="cyber-card">
-            <!-- Demonstration presets -->
-            <div class="presets-container">
-              <span class="preset-chip-label">Controlled Tests:</span>
-              <button type="button" class="preset-chip" onclick="runLiveDemo('phishing_sbi')">🚨 Phishing Simulation (Fake SBI KYC)</button>
-              <button type="button" class="preset-chip" onclick="runLiveDemo('official_portal')">✅ Official Portal (Verified SBI)</button>
-              <button type="button" class="preset-chip" onclick="runLiveDemo('ssrf_attack')">🛡️ SSRF Attack Probe (127.0.0.1)</button>
-              <button type="button" class="preset-chip" onclick="runLiveDemo('unreachable_domain')">⚠️ Unreachable / Expired Domain</button>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="liveUrlInput">Enter Live Website URL to Inspect:</label>
-              <div style="display: flex; gap: 0.75rem;">
-                <input type="url" id="liveUrlInput" class="form-control" placeholder="https://example.com or paste suspect link..." onkeydown="handleLiveUrlKeyDown(event)" style="font-family: var(--font-mono);">
-                <button type="button" class="btn btn-secondary btn-sm" onclick="clearLiveUrlInput()">Clear</button>
-              </div>
-            </div>
-
-            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
-              <button class="btn btn-primary" id="btnLiveInspect" onclick="runLiveInspection()">
-                <div class="spinner" id="liveInspectSpinner"></div>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                  <circle cx="12" cy="10" r="3"></circle>
-                </svg>
-                <span>Inspect in Sandbox Worker</span>
-              </button>
-
-              <span style="font-size: 0.8rem; color: var(--text-dim);">
-                Only HTTP/HTTPS permitted • Headless Sandbox Chrome/Edge
-              </span>
-            </div>
-
-            <!-- LIVE INSPECTION RESULTS BOX -->
-            <div class="results-box" id="liveInspectResults" style="display: none; margin-top: 1.5rem;">
-              <div class="result-card">
-                
-                <!-- Verdict Header -->
-                <div class="result-header">
-                  <div>
-                    <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.35rem;">
-                      <span class="badge-risk" id="liveRiskBadge">HIGH RISK</span>
-                      <span id="liveVerifiedStatusPill" style="background: rgba(255,255,255,0.08); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem; color: var(--cyan-accent); font-weight: 600;">Sandbox Render Complete</span>
-                    </div>
-                    <h4 id="livePageTitle" style="color: #fff; font-size: 1.15rem; margin: 0.25rem 0;">Page Title Loading...</h4>
-                    <div style="font-size: 0.82rem; color: var(--text-dim); margin-top: 0.25rem;">
-                      Inspected Destination: <strong id="liveInspectedHost" style="color: var(--cyan-accent); font-family: var(--font-mono);"></strong>
-                    </div>
-                  </div>
-                  <div class="score-meter-wrap">
-                    <div>
-                      <div class="score-number" id="liveRiskScore">85</div>
-                      <div style="font-size: 0.72rem; color: var(--text-dim); text-align: right;">THREAT SCORE / 100</div>
-                    </div>
-                    <div class="score-bar-bg">
-                      <div class="score-bar-fill" id="liveScoreBar"></div>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Executive Summary Statement -->
-                <div class="summary-narrative-box" id="liveSummaryNarrative"></div>
-
-                <!-- Live Sandboxed Screenshot Card -->
-                <div class="screenshot-container-card" id="liveScreenshotCard">
-                  <div class="screenshot-card-header">
-                    <div style="display: flex; align-items: center; gap: 0.5rem;">
-                      <span class="browser-dot" style="background: #ef4444;"></span>
-                      <span class="browser-dot" style="background: #f59e0b;"></span>
-                      <span class="browser-dot" style="background: #10b981;"></span>
-                      <span style="font-size: 0.76rem; color: var(--text-dim); margin-left: 0.5rem; font-family: var(--font-mono);" id="liveBrowserAddressBar">https://...</span>
-                    </div>
-                    <div style="display: flex; gap: 0.5rem; align-items: center;">
-                      <span class="screenshot-tag">1280x800 Sandbox Snapshot</span>
-                      <button type="button" class="btn btn-secondary btn-sm" onclick="expandScreenshotModal()" style="padding: 0.2rem 0.5rem; font-size: 0.72rem;">🔍 Enlarge</button>
-                    </div>
-                  </div>
-                  <div class="screenshot-img-wrap" id="liveScreenshotWrap">
-                    <img id="liveScreenshotImg" src="" alt="Live Sandboxed Render Screenshot" style="display: block; width: 100%; height: auto; border-radius: 0 0 var(--radius-sm) var(--radius-sm);">
-                    <div id="liveScreenshotPlaceholder" style="display: none; padding: 3rem 1rem; text-align: center; color: var(--text-dim);">
-                      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin: 0 auto 0.75rem; opacity: 0.5;">
-                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                        <line x1="2" y1="2" x2="22" y2="22"></line>
-                      </svg>
-                      <p style="font-size: 0.9rem; margin: 0;">Screenshot unavailable (Website unreachable or blocked by security guardrail).</p>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Threat Intelligence & Network Profile Grid -->
-                <div class="result-section">
-                  <div class="result-section-title">Threat Intelligence & Network Diagnostics</div>
-                  <div class="website-profile-grid" id="liveNetworkProfileGrid"></div>
-                </div>
-
-                <!-- DOM Content Forensics Metrics -->
-                <div class="result-section">
-                  <div class="result-section-title">Rendered DOM Forensics & Elements Breakdown</div>
-                  <div class="dom-metrics-grid" id="liveDomMetricsGrid"></div>
-                </div>
-
-                <!-- Evidence & Warning Findings Dossier -->
-                <div class="result-section">
-                  <div class="result-section-title">Forensic Findings & Concrete Evidence Dossier</div>
-                  <div id="liveFindingsContainer" style="display: flex; flex-direction: column; gap: 0.75rem;"></div>
-                </div>
-
-                <!-- Recommended Safety Actions -->
-                <div class="result-section">
-                  <div class="result-section-title">Actionable Safety Guidance</div>
-                  <ul class="actions-list" id="liveActionsList"></ul>
-                </div>
-
-                <!-- Audit Disclaimer -->
-                <div class="disclaimer-text" id="liveSecurityDisclaimer">
-                  <strong>Sandbox Execution Guarantee:</strong> Evaluated passively inside a disposable, ephemeral browser sandbox with strict SSRF controls. No ambient credentials or cookies were transmitted.
-                </div>
-
-              </div>
-            </div>
-
-          </div>
-        </section>
 
         <!-- ========================================================
              3. SMS SCAM DETECTOR SECTION
@@ -1076,113 +847,6 @@
                 <div class="result-section">
                   <div class="result-section-title">Caller Safety Recommendations</div>
                   <ul class="actions-list" id="phoneActionsList"></ul>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </section>
-
-        <!-- ========================================================
-             5. AI VOICE SCAM ANALYZER SECTION
-             ======================================================== -->
-        <section id="section-voice-analyzer" class="page-section">
-          <div class="section-header">
-            <div class="section-tag">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
-                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
-              </svg>
-              <span>Acoustic Parameter & Keyword Inspection</span>
-            </div>
-            <h2>AI Voice Scam Analyzer</h2>
-            <p>Upload a suspicious voice note or voicemail recording, or test preloaded digital arrest and voice kidnapping extortion scenarios.</p>
-          </div>
-
-          <div class="cyber-card" style="border-left: 4px solid var(--cyan-accent); background: rgba(0, 240, 255, 0.04);">
-            <div style="display: flex; gap: 0.75rem; align-items: flex-start;">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--cyan-accent); flex-shrink: 0;">
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="12" y1="16" x2="12" y2="12"></line>
-                <line x1="12" y1="8" x2="12.01" y2="8"></line>
-              </svg>
-              <div>
-                <h4 style="color: #fff; margin-bottom: 0.35rem;">Scientific Transparency & Experimental Status</h4>
-                <p style="font-size: 0.88rem; color: #cbd5e1;">
-                  Reliable acoustic deepfake and voice cloning detection requires a validated deep neural network (such as RawNet2 or AASIST spectral models) trained on massive multi-speaker datasets. In this threat evaluation architecture, SCAM GUARD AI demonstrates the audio extraction pipeline (WAV header inspection, sample rate, bit-depth, duration) combined with transcript-level threat keyword scanning.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="cyber-card">
-            <div class="card-header-row">
-              <div class="card-title-group">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
-                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
-                </svg>
-                <h3>Audio File Upload or Demonstration Sample</h3>
-              </div>
-            </div>
-
-            <div class="presets-container">
-              <span class="preset-chip-label">Simulate Voice Call Scenarios:</span>
-              <button class="preset-chip" onclick="simulateVoiceTest('digital_arrest')">🎙️ Digital Arrest Police Threat</button>
-              <button class="preset-chip" onclick="simulateVoiceTest('kidnap_panic')">🎙️ Fake Family Kidnap / Bail</button>
-              <button class="preset-chip" onclick="simulateVoiceTest('normal_voicemail')">🎙️ Benign Clinic Appointment</button>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="voiceFileInput">Upload Audio File (Supported: .wav, .mp3, .m4a, .ogg):</label>
-              <input type="file" id="voiceFileInput" class="form-control" accept=".wav,.mp3,.m4a,.ogg,.aac">
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="voiceTranscriptInput">Call Transcript or Spoken Words (Optional):</label>
-              <textarea id="voiceTranscriptInput" class="form-textarea" placeholder="Paste what the caller said (e.g. 'You are under digital arrest by Mumbai Police, stay on video call...')" style="min-height: 80px;"></textarea>
-            </div>
-
-            <div style="display: flex; gap: 1rem;">
-              <button class="btn btn-primary" id="btnAnalyzeVoice" onclick="analyzeVoiceFile()">
-                <div class="spinner" id="voiceSpinner"></div>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-                  <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
-                </svg>
-                <span>Run Acoustic & Threat Analysis</span>
-              </button>
-              <button class="btn btn-secondary btn-sm" onclick="clearVoiceInput()">Reset</button>
-            </div>
-
-            <div class="results-box" id="voiceResults">
-              <div class="result-card">
-                <div class="result-header">
-                  <div>
-                    <span class="badge-risk" id="voiceRiskBadge">EXPERIMENTAL ANALYSIS</span>
-                    <p id="voiceSummaryStatement" style="color: #fff; font-size: 0.95rem; margin-top: 0.5rem;"></p>
-                  </div>
-                  <div class="score-meter-wrap">
-                    <div>
-                      <div class="score-number" id="voiceRiskScore">30</div>
-                      <div style="font-size: 0.72rem; color: var(--text-dim); text-align: right;">THREAT SCORE</div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="result-section">
-                  <div class="result-section-title">Acoustic & Header Forensics</div>
-                  <div id="voiceMetadataContainer" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.75rem; background: rgba(0,0,0,0.25); padding: 1rem; border-radius: var(--radius-sm);"></div>
-                </div>
-
-                <div class="result-section">
-                  <div class="result-section-title">Extortion & Coercion Keywords Detected</div>
-                  <div class="phrases-list" id="voiceKeywordsList"></div>
-                </div>
-
-                <div class="result-section">
-                  <div class="result-section-title">Emergency Recommendations for Voice Scams</div>
-                  <ul class="actions-list" id="voiceActionsList"></ul>
                 </div>
               </div>
             </div>
